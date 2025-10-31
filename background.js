@@ -1,5 +1,5 @@
 chrome.runtime.onInstalled.addListener(() => {
-  // Create all context menu options
+  
   const contexts = ["selection"];
 
   chrome.contextMenus.create({ id: "search_google", title: "Search with Google", contexts });
@@ -37,3 +37,4 @@ chrome.contextMenus.onClicked.addListener((info, tab) => {
     });
   }
 });
+
