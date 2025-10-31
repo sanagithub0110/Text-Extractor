@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Extension Trial",
+  "version": "1.0",
+  "description": "Extract, search, translate or copy selected text.",
+  "permissions": ["contextMenus", "scripting", "tabs", "activeTab", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": ["<all_urls>"]
+}
